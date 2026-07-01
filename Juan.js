@@ -6,3 +6,4 @@ console.log(array.forEach(item => (<p>{item}</p>)))
 console.log('bug fixed')  
  hey tomi,
  how are ya doin' 
+  
